@@ -1,5 +1,5 @@
 {
-  "name": "eco-build-release-orchestrator",
+  "name": "@eco/build-release-orchestrator",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
